@@ -1,1 +1,1 @@
-Un projet réalisé par Ethan Odiet & Colin Reist
+Un projet réalisé par **Ethan Odiet** & **Colin Reist**
