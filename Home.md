@@ -11,3 +11,4 @@ Cette application sera présentée sous la forme d'une application  mobile sur t
 ## Détails des sprints
 
 Tous les objectifs des sprints sont détaillés dans la page où mène ce lien.
+[Détails des sprints](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/D%C3%A9tails-des-sprints)
