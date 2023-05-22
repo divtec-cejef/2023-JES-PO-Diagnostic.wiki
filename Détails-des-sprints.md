@@ -1,4 +1,4 @@
-**Le premier sprint** consiste à créer un jeu de base avec trois outils et formes dans l'envirronement. Le but de cette première étape est de faire en sorte que deux des trois formes changent de couleur un des carré et la dernière forme doit faire de même mais doit introduire le balayage qui nous servira par la suite.
+##Le premier sprint## consiste à créer un jeu de base avec trois outils et formes dans l'envirronement. Le but de cette première étape est de faire en sorte que deux des trois formes changent de couleur un des carré et la dernière forme doit faire de même mais doit introduire le balayage qui nous servira par la suite.
 ![image](https://user-images.githubusercontent.com/94681686/235114032-6d3a0d7f-dca6-4791-88f5-bdf70d3fa684.png)
 
 
