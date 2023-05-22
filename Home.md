@@ -7,3 +7,7 @@ Notre projet se présentera sous la forme d'un jeu sur tablette en drag and drop
 
 ## Technologies
 Cette application sera présentée sous la forme d'une application  mobile sur tablettes Android. Tout le code sera écrit en C# et l'environnement sera créé grâce à Unity.
+
+## Détails des sprints
+
+Tous les objectifs des sprints sont détaillés dans la page où mène ce lien.
