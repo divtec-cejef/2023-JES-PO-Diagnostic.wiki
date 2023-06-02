@@ -4,3 +4,7 @@
 
 * **Le deuxième sprint** à pour but de mettre en place la fonctionnalité de la loupe. L'objectif est de placer des composants sur la carte mère puis, grâce à la loupe, d'afficher les deux problèmes présents sur ces composants.
 ![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/6c3d4719-38ae-4f30-9ab0-40a89735ea8a)
+
+
+* **Le troisième sprint**, nous devons rajouter un "le savais tu" afin de permetre d'instruire l'utilisateur à propos du composant sur le quel il vient d'avoir un mini-jeu. Nous avons également fignoler quelques détails
+![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/f9f82bc5-8b55-43e6-9f57-e1e5943d4956)
