@@ -10,4 +10,4 @@ Cette application sera présentée sous la forme d'une application  mobile sur t
 
 ## [Détails des sprints](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/D%C3%A9tails-des-sprints)
 
-## [Tuto des fonctionnalités](
+## [Tuto des fonctionnalités](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/Fonctionnalit%C3%A9s)
