@@ -7,7 +7,7 @@
 
 3. Aucune forme ne doit posséder de position fixe. 
 
-### code
+### Code
 La première étape est de créer la fonction `OnMouseDrag()` Qui captera le drag du pointeur sur l'écran comme ceci : 
 
 `private void OnMouseDrag(){`
@@ -45,5 +45,38 @@ Le code mémorise la position de base de la forme et la réapplique au relâchem
 
 
 ## Zoom de la loupe
+### Préparation de la scène
+
+La loupe est créée en 2 formes, le modèle de la loupe lui même et la lentille de la loupe qui est transparent.
+
+Le modèle de la loupe doit posséder le script de drag et un collider afin que l'on puisse le bouger.
+
+La lentille doit posséder un Sprite Mask (la forme dépend de celle de la lentille)
+
+![loupe](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/d4d4d5a9-a5c5-4fbe-a3dd-5a483695e6b6)
+
+Pour la forme à agrandir, il faut l'ajouter sur la scène et la dupliquer. La forme dupliquée doit être 2,5 fois plus grande que la forme d'origine et placée aux mêmes coordonnées.
+
+Le Sprite renderer de la forme agrandie doit être légerement modifié en changant le Mask interaction à visible inside mask au lieu de none.
+
+![sprite-renderer](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/ac001064-e909-4901-835c-f461a892e334)
+
+### Code
+
+Le code suivant permet de bouger la grande forme en même temps que la loupe ce qui permet de l'afficher dans la lentille de la loupe au bon endroit par rapport à la petite forme.
+
+`[SerializeField]`
+
+`private Transform smallSheet, bigSheet;`
+
+`void Update()`
+`{`
+`bigSheet.position = smallSheet.position * 2 - transform.position;`
+`}`
+
+Voici le résultat : 
+
+![bloggif_64eeeec0c7fd9](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/c8c24b9e-3f38-4fab-b971-0625077985b7)
+
 
 ## Balayage de la poussière
