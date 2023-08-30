@@ -10,14 +10,14 @@
 ### Code
 La première étape est de créer la fonction `OnMouseDrag()` Qui captera le drag du pointeur sur l'écran comme ceci : 
 
-`private void OnMouseDrag(){`
+_private void OnMouseDrag(){_
 
-   `Vector3 newPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);`
+   _Vector3 newPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);_
 
-   `newPosition.z = 0;`
+   _newPosition.z = 0;_
 
-   `transform.position = newPosition;`
-`}`
+   _transform.position = newPosition;_
+_}_
 
 Ce code prend la position de la souris à chaque fois qu'elle bouge en maintenant le clic, il est important de fixer la position Z afin d'empêcher la forme de devenir invisible.
 Ce code donne cela : 
@@ -26,18 +26,18 @@ Ce code donne cela :
 
 la prochaine étape consiste à récupérer la position de base de la forme afin qu'elle revienne à sa position initiale lorsqu'on la lâche.
 
-`Vector3 startPosition;`
+_Vector3 startPosition;_
 
 
-`void Start(){`
+_void Start(){_
 
-`startPosition = transform.position;}`
+_startPosition = transform.position;}_
 
 
-`private void OnMouseUp(){`
+_private void OnMouseUp(){_
 
-   `transform.position = startPosition;`
-`}`
+   _transform.position = startPosition;_
+_}_
 
 Le code mémorise la position de base de la forme et la réapplique au relâchement de la souris comme ceci : 
 
@@ -65,14 +65,14 @@ Le Sprite renderer de la forme agrandie doit être légerement modifié en chang
 
 Le code suivant permet de bouger la grande forme en même temps que la loupe ce qui permet de l'afficher dans la lentille de la loupe au bon endroit par rapport à la petite forme.
 
-`[SerializeField]`
+_[SerializeField]_
 
-`private Transform smallSheet, bigSheet;`
+_private Transform smallSheet, bigSheet;_
 
-`void Update()`
-`{`
-`bigSheet.position = smallSheet.position * 2 - transform.position;`
-`}`
+_void Update()_
+_{_
+_bigSheet.position = smallSheet.position * 2 - transform.position;_
+_}_
 
 Voici le résultat : 
 
@@ -80,3 +80,61 @@ Voici le résultat :
 
 
 ## Balayage de la poussière
+### Préparation de la scène
+
+La forme que l'on veut balayer doit être sur la scène avec un collider 2D.
+
+![poussière](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/f8fb924b-df99-4ff1-a8da-a32c9a167be9)
+
+### Code
+
+_private static int accompli;_
+
+_private SpriteRenderer spriteRenderer;_
+
+_private Material spriteMaterial;_
+
+_private static int accompli;_
+
+_private SpriteRenderer spriteRenderer;_
+
+_private Material spriteMaterial;_
+
+_private Color targetColor;_
+
+_private Color originalColor;_
+
+_private void Start()_
+    _{_
+
+   _spriteRenderer = GetComponent<SpriteRenderer>();_
+
+   _spriteMaterial = spriteRenderer.material;_
+
+   _originalColor = spriteMaterial.color;_
+
+   _targetColor = originalColor;_
+    
+_}_
+
+_private void OnMouseExit()_
+_{_
+
+_targetColor.a -= 0.2f;_
+
+_originalColor = targetColor;_
+
+
+_if (spriteMaterial.color.a < 0.6f)_
+_{_
+_Destroy(spriteRenderer.gameObject);_
+_}_
+
+_spriteMaterial.color = originalColor;_
+_}_
+
+Ce code capte la sortie du pointeur de la souris et augmente la transparence de la forme a chaque fois. Après que la transparence ait dépassé une certaine limite, la forme disparait.
+
+Résultat : 
+
+![bloggif_64ef2b1ad2e40](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/434db3e5-4ec2-4eb7-a8c6-7039e714ae6f)
