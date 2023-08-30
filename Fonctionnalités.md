@@ -12,11 +12,11 @@ La première étape est de créer la fonction `OnMouseDrag()` Qui captera le dra
 
 `private void OnMouseDrag(){`
 
-> `Vector3 newPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);`
+   `Vector3 newPosition = Camera.main.ScreenToWorldPoint(Input.mousePosition);`
 
-> `newPosition.z = 0;`
+   `newPosition.z = 0;`
 
-> `transform.position = newPosition;`
+   `transform.position = newPosition;`
 `}`
 
 Ce code prend la position de la souris à chaque fois qu'elle bouge en maintenant le clic, il est important de fixer la position Z afin d'empêcher la forme de devenir invisible.
@@ -28,15 +28,15 @@ la prochaine étape consiste à récupérer la position de base de la forme afin
 
 `Vector3 startPosition;`
 
-> `void Start()`
-`{`
 
-> > `startPosition = transform.position;`
-> `}`
+`void Start(){`
+
+`startPosition = transform.position;}`
+
 
 `private void OnMouseUp(){`
 
-> `transform.position = startPosition;`
+   `transform.position = startPosition;`
 `}`
 
 Le code mémorise la position de base de la forme et la réapplique au relâchement de la souris comme ceci : 
