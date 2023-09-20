@@ -9,6 +9,5 @@ Notre projet se présentera sous la forme d'un jeu sur tablette en drag and drop
 Cette application sera présentée sous la forme d'une application  mobile sur tablettes Android. Tout le code sera écrit en C# et l'environnement sera créé grâce à Unity.
 
 ## Autres pages
-[Détails des sprints](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/D%C3%A9tails-des-sprints)
 
 [Tuto des fonctionnalités](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/Fonctionnalit%C3%A9s)
