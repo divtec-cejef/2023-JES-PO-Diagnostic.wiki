@@ -8,7 +8,7 @@ il y'a d'autres solutions comme [visual studio code](https://code.visualstudio.c
 
 ## Installation de Unity
 
-## (optionnel) installation de github desktop
+## Installation de github desktop (optionnel)
 
 installer [github desktop](https://desktop.github.com) est optionnel mais est fortement recommandé !
 
