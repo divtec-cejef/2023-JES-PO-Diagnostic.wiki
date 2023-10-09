@@ -8,3 +8,8 @@ il y'a d'autres solutions comme [visual studio code](https://code.visualstudio.c
 
 ## Installation de Unity
 
+### (optionnel) installation de github desktop
+
+[github desktop](https://desktop.github.com)
+
+l'installtion de ce programme facilite grandement le transfert des fichiers modifiés directement par Unity, qui ne sont par forcément capté par les intégrations github des éditeurs de code 
