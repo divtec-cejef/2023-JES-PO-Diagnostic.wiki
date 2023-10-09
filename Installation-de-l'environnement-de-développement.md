@@ -6,6 +6,12 @@ Ouvrez votre [Jetbrains toolbox](https://www.jetbrains.com/toolbox-app/) et inst
 
 il y'a d'autres solutions comme [visual studio code](https://code.visualstudio.com) mais pour lui on vous laisse faire
 
+### Lier Rider et Unity
+
+Dans _Edit -> preferences -> externals tools_
+
+![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3ab756b7-160a-421a-8d56-9121ebc30867)
+
 ## Installation de Unity
 
 ### Unity Hub
