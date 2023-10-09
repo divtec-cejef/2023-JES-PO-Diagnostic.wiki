@@ -8,6 +8,18 @@ il y'a d'autres solutions comme [visual studio code](https://code.visualstudio.c
 
 ## Installation de Unity
 
+### Unity Hub
+
+Pour obtenir une licence Student pour Unity il faut passer par ce formulaire : [Unity Student](https://unity.com/fr/products/unity-student?currency=EUR)
+
+Vous pouvez ensuite installer Unity Hub et vous y connecter en suivant ce lien : [Installation Unity Hub](https://unity.com/fr/download)
+
+### Moteur de jeu
+
+Une fois Unity Hub installé il faut passer à l'installation du moteur de jeu. Pour ce projet, il faut choisir la version 2021.3.22f1 en ajoutant le module Android Build Support et désactiver Microsoft Visual Studio Community 2019.
+
+![install](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/1b31a74d-fc3e-462f-aeea-9470cdbb0ccb)
+
 ## Installation de github desktop (optionnel)
 
 installer [github desktop](https://desktop.github.com) est optionnel mais est fortement recommandé !
@@ -15,3 +27,4 @@ installer [github desktop](https://desktop.github.com) est optionnel mais est fo
 l'installtion de ce programme facilite grandement le transfert des fichiers modifiés directement par Unity, qui ne sont par forcément capté par les intégrations github des éditeurs de code 
 
 ![Capture d'écran 2023-10-09 140449](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/1b49ea6f-5039-4c74-b896-65202aae8b35)
+
