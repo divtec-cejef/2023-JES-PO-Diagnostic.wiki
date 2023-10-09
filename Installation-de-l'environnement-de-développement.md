@@ -12,6 +12,8 @@ Dans _Edit -> preferences -> externals tools_
 
 ![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3ab756b7-160a-421a-8d56-9121ebc30867)
 
+Utilisez le bouton regenerate files (un redémarrage peut aider)
+
 ## Installation de Unity
 
 ### Unity Hub
