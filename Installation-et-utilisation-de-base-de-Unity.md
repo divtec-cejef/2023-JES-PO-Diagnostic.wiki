@@ -1,18 +1,3 @@
-# Installation de Unity
-
-## Unity Hub
-
-Pour obtenir une licence Student pour Unity il faut passer par ce formulaire : [Unity Student](https://unity.com/fr/products/unity-student?currency=EUR)
-
-Vous pouvez ensuite installer Unity Hub et vous y connecter en suivant ce lien : [Installation Unity Hub](https://unity.com/fr/download)
-
-## Moteur de jeu
-
-Une fois Unity Hub installé il faut passer à l'installation du moteur de jeu. Pour ce projet, il faut choisir la version 2021.3.22f1 en ajoutant le module Android Build Support et désactiver Microsoft Visual Studio Community 2019.
-
-![install](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/1b31a74d-fc3e-462f-aeea-9470cdbb0ccb)
-
-
 # Utilisation de base
 
 ## Créer sa première scène
