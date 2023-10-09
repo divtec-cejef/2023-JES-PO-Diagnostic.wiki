@@ -10,4 +10,6 @@ Cette application sera présentée sous la forme d'une application  mobile sur t
 
 ## Autres pages
 
+[Installation et utilisation de Unity](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/Installation-et-utilisation-de-base-de-Unity)
+
 [Tuto des fonctionnalités](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/wiki/Fonctionnalit%C3%A9s)
