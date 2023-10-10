@@ -51,7 +51,7 @@ Cliquez le bouton _Open with github desktop_ et récupérer le projet
 
 Ouvrez Unity hub et cliquez sur la flèche sur le bouton _Open_ et appuyez sur _Add project from disk_ et retrouvez là où vous avez précédemment rajouté le projet 
 
-Un exemple du chemin d'accès : C:\Users\UTILISATEUR\Documents\GitHub\2023-JES-PO-Diagnostic
+Un exemple du chemin d'accès : _C:\Users\UTILISATEUR\Documents\GitHub\2023-JES-PO-Diagnostic_
 
 ![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/11a20079-e76d-4dd2-a8c4-e20d71062fcb)
 
