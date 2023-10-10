@@ -14,7 +14,7 @@ Dans _Edit -> preferences -> externals tools_
 
 Utilisez le bouton _regenerate project files_ (un redémarrage peut aider)
 
-Maintenant quand vous ouvrirez vos scripts Rider serait l'éditeur de code par défaut
+Maintenant quand vous ouvrirez vos scripts Rider sera l'éditeur de code par défaut
 
 ## Installation de Unity
 
