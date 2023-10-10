@@ -1,10 +1,10 @@
-# rajout d'un bouton pour changer la scène
+# Bouton pour changer de scène
 
 ## rajout d'une nouvelle scène
 
-pour rajout de la nouvelle scène il suffit d'aller dans le dossier scène et faire un _clique droit -> create -> scene_
+pour rajouter la nouvelle scène il suffit d'aller dans le dossier scène et faire un _clique droit -> create -> scene_
 
-Une scène devrait apparaitre vierge
+Une scène devrait apparaitre vierge de tout contenu sauf une caméra et un event systeme
 
 ## rajout du bouton et ajustement de sa taille
 
