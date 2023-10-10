@@ -1,4 +1,4 @@
-## Installation de JetBrains Rider
+## Installation de l'éditeur de code JetBrains Rider
 
 Ouvrez votre [Jetbrains toolbox](https://www.jetbrains.com/toolbox-app/) et installez Rider
 
