@@ -8,11 +8,9 @@ il y'a d'autres solutions comme [visual studio code](https://code.visualstudio.c
 
 ## Installation de Unity
 
-### Unity Hub
+Télécharger Unity sur [https://unity.com/fr/download](https://unity.com/fr/download)
 
-Pour obtenir une licence Student pour Unity il faut passer par ce formulaire : [Unity Student](https://unity.com/fr/products/unity-student?currency=EUR)
-
-Vous pouvez ensuite installer Unity Hub et vous y connecter en suivant ce lien : [Installation Unity Hub](https://unity.com/fr/download)
+Pour obtenir une licence Student pour Unity il faut passer par ce formulaire : [https://unity.com/fr/products/unity-student](https://unity.com/fr/products/unity-student)
 
 ### Moteur de jeu
 
