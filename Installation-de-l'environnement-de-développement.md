@@ -6,16 +6,6 @@ Ouvrez votre [Jetbrains toolbox](https://www.jetbrains.com/toolbox-app/) et inst
 
 il y'a d'autres solutions comme [visual studio code](https://code.visualstudio.com) mais pour lui on vous laisse faire
 
-### Lier Rider et Unity
-
-Dans _Edit -> preferences -> externals tools_
-
-![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3ab756b7-160a-421a-8d56-9121ebc30867)
-
-Utilisez le bouton _regenerate project files_ (un redémarrage peut aider)
-
-Maintenant quand vous ouvrirez vos scripts Rider sera l'éditeur de code par défaut
-
 ## Installation de Unity
 
 ### Unity Hub
@@ -29,6 +19,16 @@ Vous pouvez ensuite installer Unity Hub et vous y connecter en suivant ce lien :
 Une fois Unity Hub installé il faut passer à l'installation du moteur de jeu. Pour ce projet, il faut choisir la version 2021.3.22f1 en ajoutant le module Android Build Support et désactiver Microsoft Visual Studio Community 2019.
 
 ![install](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681675/1b31a74d-fc3e-462f-aeea-9470cdbb0ccb)
+
+### Lier Rider et Unity
+
+Dans _Edit -> preferences -> externals tools_
+
+![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3ab756b7-160a-421a-8d56-9121ebc30867)
+
+Utilisez le bouton _regenerate project files_ (un redémarrage peut aider)
+
+Maintenant quand vous ouvrirez vos scripts Rider sera l'éditeur de code par défaut
 
 ## Installation de github desktop (optionnel)
 
