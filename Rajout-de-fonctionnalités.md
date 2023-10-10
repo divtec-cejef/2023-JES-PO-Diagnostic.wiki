@@ -1,5 +1,7 @@
 # Bouton pour changer de scène
 
+Cette page à pour but de vous montrer comment rajouter un bouton capable de vous faire changer de scène lors d'un clique dessus
+
 ## rajout d'une nouvelle scène
 
 pour rajouter la nouvelle scène il suffit d'aller dans le dossier scène et faire un _clique droit -> create -> scene_
