@@ -1,3 +1,5 @@
+# Installation des applications
+
 ## Installation de l'éditeur de code JetBrains Rider
 
 Ouvrez votre [Jetbrains toolbox](https://www.jetbrains.com/toolbox-app/) et installez Rider
@@ -26,3 +28,4 @@ l'installtion de ce programme facilite grandement le transfert des fichiers modi
 
 ![Capture d'écran 2023-10-09 140449](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/1b49ea6f-5039-4c74-b896-65202aae8b35)
 
+# récupération du projet
