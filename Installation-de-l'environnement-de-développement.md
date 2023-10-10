@@ -20,16 +20,6 @@ Une fois Unity Hub installé il faut passer à l'installation du moteur de jeu. 
 
 ![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/49cd2547-f34a-4376-b41a-1c0fe9078923)
 
-### Lier Rider et Unity
-
-Dans _Edit -> preferences -> externals tools_
-
-![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3ab756b7-160a-421a-8d56-9121ebc30867)
-
-Utilisez le bouton _regenerate project files_ (un redémarrage peut aider)
-
-Maintenant quand vous ouvrirez vos scripts Rider sera l'éditeur de code par défaut
-
 ## Installation de github desktop (optionnel)
 
 installer [github desktop](https://desktop.github.com) est optionnel mais est fortement recommandé !
