@@ -1,6 +1,6 @@
 ## voici comment rajouter le jeu sur la tablette
 
-Commencer par vous assurer que la tablette sois chargée, allumée et branché au PC, ensuite vous pouvez faire _CTRL + SHIFT + B_ ce qui ouvre un fenêtre avec plusieurs options
+Commencer par vous assurer que la tablette sois chargée, allumée et branché au PC, vous pouvez faire _CTRL + SHIFT + B_ ce qui ouvre un fenêtre avec plusieurs options
 
 ![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/e8608425-1200-42ce-bc4e-e8b77dfa1552)
 
