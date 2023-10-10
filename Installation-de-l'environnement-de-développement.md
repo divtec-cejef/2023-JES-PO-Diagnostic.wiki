@@ -18,7 +18,7 @@ Vous pouvez ensuite installer Unity Hub et vous y connecter en suivant ce lien :
 
 Une fois Unity Hub installé il faut passer à l'installation du moteur de jeu. Pour ce projet, il faut choisir la version 2021.3.22f1 en ajoutant le module Android Build Support et désactiver Microsoft Visual Studio Community 2019.
 
-![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3d8144ec-dbd0-414e-aed2-b6ae3b00396b)
+![image](https://github.com/divtec-cejef/2023-JES-PO-Diagnostic/assets/94681686/3dd5ccf7-9d4a-49d1-b391-bfa7e1b9f80e)
 
 ### Lier Rider et Unity
 
